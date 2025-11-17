@@ -1,0 +1,290 @@
+/* OSNOVNI STILOVI - Reset i tipografija */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* GLAVNI CONTAINER - Centrira sadržaj */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* NASLOVI */
+.main-title {
+    color: #667eea;
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+/* TAB DUGMIĆI - Prebacivanje između Login i Signup */
+.tab-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #667eea;
+    background: white;
+    color: #667eea;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+.tab-btn.active {
+    background: #667eea;
+    color: white;
+}
+
+/* FORME - Login i Signup */
+.form-container {
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.form-container.hidden {
+    display: none;
+}
+
+.form-container h2 {
+    color: #333;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* INPUT GRUPE - Labela + Input polje */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.input-group small {
+    display: block;
+    color: #999;
+    margin-top: 5px;
+    font-size: 0.85em;
+}
+
+/* DUGMIĆI */
+.btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    background: #4CAF50;
+}
+
+.btn-danger {
+    background: #f44336;
+}
+
+/* PORUKE - Success i Error */
+.message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    display: none;
+}
+
+.message.show {
+    display: block;
+}
+
+.message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 2px solid #c3e6cb;
+}
+
+.message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 2px solid #f5c6cb;
+}
+
+/* ADMIN PANEL - Prikaz korisnika */
+.admin-panel {
+    background: #fff3cd;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border: 2px solid #ffc107;
+}
+
+.admin-panel h3 {
+    color: #856404;
+    margin-bottom: 10px;
+}
+
+.info-text {
+    color: #856404;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+}
+
+#usersList {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.user-item {
+    padding: 15px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+}
+
+.user-item strong {
+    color: #667eea;
+}
+
+.user-item p {
+    margin: 5px 0;
+    color: #666;
+}
+
+/* OBJAŠNJENJA - Edukativni dio */
+.explanation-panel {
+    background: #e3f2fd;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #2196F3;
+}
+
+.explanation-panel h3 {
+    color: #1976d2;
+    margin-bottom: 20px;
+}
+
+.explanation-box {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.explanation-box h4 {
+    color: #667eea;
+    margin-bottom: 10px;
+}
+
+.explanation-box p {
+    color: #666;
+    margin: 5px 0;
+    padding-left: 10px;
+}
+
+/* RESPONZIVNI DIZAJN - Za mobilne uređaje */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .main-title {
+        font-size: 1.8em;
+    }
+    
+    .tab-buttons {
+        flex-direction: column;
+    }
+    
+    .form-container {
+        padding: 20px;
+    }
+}
+
+/* ANIMACIJE */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-container {
+    animation: slideIn 0.3s ease;
+}

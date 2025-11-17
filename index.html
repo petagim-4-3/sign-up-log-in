@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prijava i Registracija - Demo za učenike</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Container za celu stranicu -->
+    <div class="container">
+        
+        <!-- Naslov stranice -->
+        <h1 class="main-title">Sistem Prijave i Registracije</h1>
+        <p class="subtitle">Edukativni primer za učenike 4. razreda gimnazije</p>
+
+        <!-- Dugmići za prebacivanje između prijave i registracije -->
+        <div class="tab-buttons">
+            <button class="tab-btn active" id="loginTab">Prijava (Login)</button>
+            <button class="tab-btn" id="signupTab">Registracija (Sign Up)</button>
+        </div>
+
+        <!-- FORMA ZA PRIJAVU (LOGIN) -->
+        <div class="form-container" id="loginForm">
+            <h2>Prijavi se</h2>
+            
+            <!-- Input polja za prijavu -->
+            <div class="input-group">
+                <label for="loginUsername">Korisničko ime:</label>
+                <input type="text" id="loginUsername" placeholder="Unesi korisničko ime" required>
+            </div>
+
+            <div class="input-group">
+                <label for="loginPassword">Lozinka:</label>
+                <input type="password" id="loginPassword" placeholder="Unesi lozinku" required>
+            </div>
+
+            <!-- Dugme za prijavu -->
+            <button class="btn" id="loginBtn">Prijavi se</button>
+
+            <!-- Poruka o grešci ili uspjehu -->
+            <div class="message" id="loginMessage"></div>
+        </div>
+
+        <!-- FORMA ZA REGISTRACIJU (SIGN UP) -->
+        <div class="form-container hidden" id="signupForm">
+            <h2>Registruj se</h2>
+            
+            <!-- Input polja za registraciju -->
+            <div class="input-group">
+                <label for="signupUsername">Korisničko ime:</label>
+                <input type="text" id="signupUsername" placeholder="Izaberi korisničko ime" required>
+                <small>Minimalno 4 karaktera</small>
+            </div>
+
+            <div class="input-group">
+                <label for="signupEmail">Email adresa:</label>
+                <input type="email" id="signupEmail" placeholder="tvoj@email.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="signupPassword">Lozinka:</label>
+                <input type="password" id="signupPassword" placeholder="Izaberi lozinku" required>
+                <small>Minimalno 6 karaktera</small>
+            </div>
+
+            <div class="input-group">
+                <label for="signupPasswordConfirm">Potvrdi lozinku:</label>
+                <input type="password" id="signupPasswordConfirm" placeholder="Ponovi lozinku" required>
+            </div>
+
+            <!-- Dugme za registraciju -->
+            <button class="btn" id="signupBtn">Registruj se</button>
+
+            <!-- Poruka o grešci ili uspjehu -->
+            <div class="message" id="signupMessage"></div>
+        </div>
+
+        <!-- SEKCIJA SA PRIKAZOM SVIH KORISNIKA (ADMIN PANEL) -->
+        <div class="admin-panel">
+            <h3>🔍 Admin Panel - Registrovani korisnici</h3>
+            <p class="info-text">Ovaj dio pokazuje sve registrovane korisnike (u realnom sistemu bi bio zaštićen!)</p>
+            
+            <button class="btn btn-secondary" id="showUsersBtn">Prikaži sve korisnike</button>
+            <button class="btn btn-danger" id="clearUsersBtn">Obriši sve korisnike</button>
+            
+            <div id="usersList"></div>
+        </div>
+
+        <!-- SEKCIJA SA OBJAŠNJENJIMA ZA UČENIKE -->
+        <div class="explanation-panel">
+            <h3>📚 Kako ovo radi?</h3>
+            <div class="explanation-box">
+                <h4>HTML (index.html):</h4>
+                <p>✓ Struktura stranice - forme, input polja, dugmići</p>
+                <p>✓ Semantički elementi (div, form, button, input)</p>
+            </div>
+            
+            <div class="explanation-box">
+                <h4>CSS (style.css):</h4>
+                <p>✓ Stilizacija - boje, veličine, raspored elemenata</p>
+                <p>✓ Responzivni dizajn (radi na svim uređajima)</p>
+                <p>✓ Animacije i prelazi (hover efekti)</p>
+            </div>
+            
+            <div class="explanation-box">
+                <h4>JavaScript (script.js):</h4>
+                <p>✓ Validacija podataka (provjera unosa)</p>
+                <p>✓ localStorage - čuvanje podataka u browseru</p>
+                <p>✓ Event listeners - reagovanje na klikove</p>
+                <p>✓ DOM manipulacija - izmjena HTML sadržaja</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Povezivanje JavaScript fajla -->
+    <script src="script.js"></script>
+</body>
+</html>
